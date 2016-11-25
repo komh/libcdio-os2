@@ -90,6 +90,7 @@ libcdio_sources = \
 	MSWindows/win32.h \
 	netbsd.c \
 	osx.c \
+	os2.c \
 	read.c \
 	sector.c \
 	solaris.c \

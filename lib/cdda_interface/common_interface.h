@@ -28,7 +28,7 @@
 #include <cdio/types.h>
 #include "low_interface.h"
 
-#if defined(HAVE_LSTAT) && !defined(HAVE_WIN32_CDROM)
+#if defined(HAVE_LSTAT) && !defined(HAVE_WIN32_CDROM) && !defined(HAVE_OS2_CDROM)
 /* Define this if the CD-ROM device is a file in the filesystem
    that can be lstat'd
 */

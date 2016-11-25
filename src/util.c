@@ -160,7 +160,7 @@ open_input(const char *psz_source, source_image_t source_image,
 char *
 fillout_device_name(const char *device_name) 
 {
-#if defined(HAVE_WIN32_CDROM)
+#if defined(HAVE_WIN32_CDROM) || defined(HAVE_OS2_CDROM)
   return strdup(device_name);
 #else
   unsigned int prefix_len = strlen(DEV_PREFIX);

@@ -71,6 +71,8 @@ const driver_id_t cdio_os_driver = DRIVER_OSX;
 const driver_id_t cdio_os_driver = DRIVER_SOLARIS;
 #elif  HAVE_DARWIN_WIN32
 const driver_id_t cdio_os_driver = DRIVER_WIN32;
+#elif  HAVE_OS2_CDROM
+const driver_id_t cdio_os_driver = DRIVER_OS2;
 #else 
 const driver_id_t cdio_os_driver = DRIVER_UNKNOWN;
 #endif
@@ -211,6 +213,19 @@ CdIo_driver_t CdIo_all_drivers[CDIO_MAX_DRIVER+1] = {
    &cdio_is_device_win32,
    &cdio_get_devices_win32,
    &close_tray_win32
+  },
+
+  {DRIVER_OS2,
+   CDIO_SRC_IS_DEVICE_MASK|CDIO_SRC_IS_NATIVE_MASK|CDIO_SRC_IS_SCSI_MASK,
+   "OS2",
+   "IBM OS/2 driver",
+   &cdio_have_os2,
+   &cdio_open_os2,
+   &cdio_open_am_os2,
+   &cdio_get_default_device_os2,
+   &cdio_is_device_os2,
+   &cdio_get_devices_os2,
+   &close_tray_os2
   },
 
   {DRIVER_CDRDAO,
@@ -939,6 +954,7 @@ cdio_open_am (const char *psz_orig_source, driver_id_t driver_id,
   case DRIVER_SOLARIS:
   case DRIVER_WIN32:
   case DRIVER_OSX:
+  case DRIVER_OS2:
   case DRIVER_NRG:
   case DRIVER_BINCUE:
   case DRIVER_CDRDAO:

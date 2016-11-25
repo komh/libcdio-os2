@@ -488,6 +488,7 @@ extern "C" {
   driver_return_code_t close_tray_osx     (const char *psz_drive);
   driver_return_code_t close_tray_solaris (const char *psz_drive);
   driver_return_code_t close_tray_win32   (const char *psz_drive);
+  driver_return_code_t close_tray_os2     (const char *psz_drive);
 
   bool cdio_have_netbsd(void);
   CdIo_t * cdio_open_netbsd (const char *psz_source);
@@ -530,6 +531,10 @@ extern "C" {
   /*! DEPRICATED: use cdio_have_driver().
     True if Microsoft Windows driver is available. */
   bool cdio_have_win32   (void);
+
+  /*! DEPRICATED: use cdio_have_driver().
+    True if IBM OS/2 driver is available. */
+  bool cdio_have_os2     (void);
 
   /*! True if Nero driver is available. */
   bool cdio_have_nrg     (void);
