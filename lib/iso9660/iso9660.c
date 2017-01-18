@@ -74,7 +74,11 @@ unsetenv(const char *envname)
 #endif
 
 #ifndef HAVE_TIMEGM
+#ifndef __KLIBC__
 static time_t
+#else
+time_t
+#endif
 timegm(struct tm *tm)
 {
   time_t ret;
