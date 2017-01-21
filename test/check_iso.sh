@@ -11,7 +11,7 @@ fi
 
 . ${top_builddir}/test/check_common_fn
 
-if test ! -x ../src/iso-info ; then
+if test ! -x ../src/iso-info.exe ; then
   exit 77
 fi
 

@@ -52,7 +52,7 @@ test_cdinfo() {
   outfile="$2"
   rightfile="$3"
 
-  CD_INFO="../src/cd-info"
+  CD_INFO="../src/cd-info.exe"
 
   if [ ! -x ${CD_INFO} ]; then
     echo "$0: No ${CD_INFO}"
@@ -60,8 +60,8 @@ test_cdinfo() {
   fi
 
   if ${CD_INFO} --no-header ${opts} >${outfile} 2>&1 ; then 
-    if test "/usr/bin/diff" != no; then
-      if /usr/bin/diff  -w --unified ${outfile} ${rightfile} ; then
+    if test "f:/usr/local/bin/diff" != no; then
+      if f:/usr/local/bin/diff  -w --unified ${outfile} ${rightfile} ; then
 	rm -f $outfile
 	return 0
       else
@@ -85,7 +85,7 @@ test_iso_info() {
   outfile="$2"
   rightfile="$3"
 
-  ISO_INFO="../src/iso-info"
+  ISO_INFO="../src/iso-info.exe"
 
   if [ ! -x ${ISO_INFO} ]; then
     echo "$0: No ${ISO_INFO}"
@@ -95,7 +95,7 @@ test_iso_info() {
   cmdline="${ISO_INFO} --no-header ${opts}"
   if $cmdline  >${outfile} 2>&1 ; then 
     if test "/usr/bin/diff" != no; then
-      if /usr/bin/diff  -w --unified ${outfile} ${rightfile} ; then
+      if f:/usr/local/bin/diff  -w --unified ${outfile} ${rightfile} ; then
 	rm -f $outfile
 	return 0
       else
@@ -119,7 +119,7 @@ test_iso_read() {
   outfile="$2"
   rightfile="$3"
 
-  ISO_READ="../src/iso-read"
+  ISO_READ="../src/iso-read.exe"
 
   if [ ! -x ${ISO_READ} ]; then
     echo "$0: No ${ISO_READ}"
@@ -127,8 +127,8 @@ test_iso_read() {
   fi
 
   if ${ISO_READ} ${opts} -o ${outfile} 2>&1 ; then 
-    if test "/usr/bin/diff" != no; then
-      if /usr/bin/diff  -w --unified ${outfile} ${rightfile} ; then
+    if test "f:/usr/local/bin/diff" != no; then
+      if f:/usr/local/bin/diff  -w --unified ${outfile} ${rightfile} ; then
 	rm -f $outfile
 	return 0
       else
@@ -152,7 +152,7 @@ test_cd_read() {
   outfile="$2"
   rightfile="$3"
 
-  CD_READ="../src/cd-read"
+  CD_READ="../src/cd-read.exe"
 
   if [ ! -x ${CD_READ} ]; then
     echo "$0: No ${CD_READ}"
@@ -160,8 +160,8 @@ test_cd_read() {
   fi
 
   if ${CD_READ} --no-header ${opts} >${outfile} 2>&1 ; then 
-    if test "/usr/bin/diff" != no; then
-      if /usr/bin/diff  -w --unified ${outfile} ${rightfile} ; then
+    if test "f:/usr/local/bin/diff" != no; then
+      if f:/usr/local/bin/diff  -w --unified ${outfile} ${rightfile} ; then
 	rm -f $outfile
 	return 0
       else

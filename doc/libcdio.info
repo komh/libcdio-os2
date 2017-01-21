@@ -1,7 +1,8 @@
-This is libcdio.info, produced by makeinfo version 4.11 from
+This is libcdio.info, produced by makeinfo version 4.8 from
 libcdio.texi.
 
-This manual documents `libcdio', the GNU CD Input and Control Library.
+   This manual documents `libcdio', the GNU CD Input and Control
+Library.
 
    Copyright (C) 2003, 2004, 2005, 2006, 2007, 2008 Rocky Bernstein and
 Herbert Valerio Riedel.
@@ -3134,7 +3135,7 @@ General Index
  [index ]
 * Menu:
 
-* ASPI:                                  Glossary.            (line   9)
+* ASPI:                                  Glossary.            (line 272)
 * BIN/CUE, CD Image Format:              CDRWIN BIN/CUE Format.
                                                               (line   6)
 * CD Text <1>:                           Glossary.            (line  77)
@@ -3157,21 +3158,21 @@ General Index
 * gaps <1>:                              Pre-gaps.            (line   6)
 * gaps:                                  Tracks.              (line   6)
 * GNU:                                   Glossary.            (line 110)
-* Green Book <1>:                        White Book.          (line   6)
-* Green Book:                            Green Book.          (line   6)
+* Green Book <1>:                        Green Book.          (line   6)
+* Green Book:                            White Book.          (line   6)
 * ISO:                                   Glossary.            (line 118)
-* ISO 9660 <1>:                          Glossary.            (line 121)
-* ISO 9660:                              ISO 9660.            (line   6)
-* Joliet extensions <1>:                 Glossary.            (line 140)
-* Joliet extensions:                     Joliet Extensions.   (line   6)
+* ISO 9660 <1>:                          ISO 9660.            (line   6)
+* ISO 9660:                              Glossary.            (line 121)
+* Joliet extensions <1>:                 Joliet Extensions.   (line   6)
+* Joliet extensions:                     Glossary.            (line 140)
 * LBA <1>:                               Glossary.            (line 152)
 * LBA:                                   Sectors.             (line   6)
-* lead in <1>:                           Glossary.            (line 159)
-* lead in:                               Pre-gaps.            (line   6)
+* lead in <1>:                           Pre-gaps.            (line   6)
+* lead in:                               Glossary.            (line 159)
 * lead out <1>:                          Pre-gaps.            (line   6)
 * lead out:                              Tracks.              (line  19)
-* LSN <1>:                               Glossary.            (line 167)
-* LSN:                                   Sectors.             (line   6)
+* LSN <1>:                               Sectors.             (line   6)
+* LSN:                                   Glossary.            (line 167)
 * MCN:                                   Glossary.            (line 176)
 * Mixed Mode CD:                         Glossary.            (line 189)
 * MMC (Multimedia Commands):             Glossary.            (line 180)
@@ -3179,14 +3180,14 @@ General Index
 * Mode 2:                                Mode 2.              (line   6)
 * MSF:                                   Sectors.             (line   6)
 * Multisession:                          Glossary.            (line 195)
-* Nero NRG, CD-Image format <1>:         Glossary.            (line 199)
-* Nero NRG, CD-Image format:             NRG Format.          (line   6)
+* Nero NRG, CD-Image format <1>:         NRG Format.          (line   6)
+* Nero NRG, CD-Image format:             Glossary.            (line 199)
 * pre-gap:                               Pre-gaps.            (line   6)
 * Q sub-channel:                         Pre-gaps.            (line   6)
 * Red Book:                              Red Book.            (line   6)
-* Rock Ridge extensions <1>:             Glossary.            (line 204)
-* Rock Ridge extensions:                 Rock Ridge Extensions.
+* Rock Ridge extensions <1>:             Rock Ridge Extensions.
                                                               (line   6)
+* Rock Ridge extensions:                 Glossary.            (line 204)
 * SCSI:                                  Glossary.            (line 208)
 * SCSI CDB:                              Glossary.            (line 214)
 * SCSI Pass Through Interface.:          Glossary.            (line 218)
@@ -3202,66 +3203,66 @@ General Index
 
 
 Tag Table:
-Node: Top808
-Node: History1703
-Node: Previous Work3736
-Ref: Previous Work-Footnote-17873
-Ref: Previous Work-Footnote-27996
-Node: Purpose8263
-Ref: Purpose-Footnote-112693
-Node: CD Formats12882
-Node: Red Book13674
-Node: CD Text15145
-Node: CDDB17191
-Node: Yellow Book18565
-Node: ISO 966019112
-Node: ISO 9660 Level 119949
-Node: ISO 9660 Level 220567
-Node: ISO 9660 Level 320840
-Node: Joliet Extensions21614
-Node: Rock Ridge Extensions22724
-Node: Mode 123662
-Node: Mode 224531
-Node: Green Book25544
-Node: White Book26306
-Node: CD Image Formats27239
-Node: CDRDAO TOC Format28523
-Node: CDRWIN BIN/CUE Format31916
-Node: NRG Format33659
-Node: CD Units34422
-Node: Tracks34681
-Node: Sectors36353
-Ref: Sectors-Footnote-139602
-Node: Pre-gaps39715
-Node: How to use47300
-Node: Example 148406
-Node: Example 252040
-Node: Example 353458
-Node: Example 458921
-Node: Example 561601
-Node: Example 663456
-Node: Example 765617
-Node: All sample programs69729
-Node: Utility Programs72747
-Node: cd-drive73299
-Node: cd-info73538
-Node: cd-read74015
-Node: iso-info74338
-Node: iso-read74537
-Node: CD-ROM Access and Drivers74711
-Node: MMC75135
-Node: GNU/Linux78483
-Node: Microsoft79048
-Node: Solaris79865
-Node: FreeBSD80337
-Node: OS X80761
-Node: Internal Program Organization81421
-Node: ISO-9660 Character Sets87946
-Node: ISO646 d-Characters88261
-Node: ISO646 a-Characters88708
-Node: Glossary89155
-Ref: Glossary-Footnote-1101298
-Node: GNU Free Documentation License101472
-Node: General Index123829
+Node: Top810
+Node: History1705
+Node: Previous Work3738
+Ref: Previous Work-Footnote-17875
+Ref: Previous Work-Footnote-27998
+Node: Purpose8265
+Ref: Purpose-Footnote-112695
+Node: CD Formats12884
+Node: Red Book13676
+Node: CD Text15147
+Node: CDDB17193
+Node: Yellow Book18567
+Node: ISO 966019114
+Node: ISO 9660 Level 119951
+Node: ISO 9660 Level 220569
+Node: ISO 9660 Level 320842
+Node: Joliet Extensions21616
+Node: Rock Ridge Extensions22726
+Node: Mode 123664
+Node: Mode 224533
+Node: Green Book25546
+Node: White Book26308
+Node: CD Image Formats27241
+Node: CDRDAO TOC Format28525
+Node: CDRWIN BIN/CUE Format31918
+Node: NRG Format33661
+Node: CD Units34424
+Node: Tracks34683
+Node: Sectors36355
+Ref: Sectors-Footnote-139604
+Node: Pre-gaps39717
+Node: How to use47302
+Node: Example 148408
+Node: Example 252042
+Node: Example 353460
+Node: Example 458923
+Node: Example 561603
+Node: Example 663458
+Node: Example 765619
+Node: All sample programs69731
+Node: Utility Programs72749
+Node: cd-drive73301
+Node: cd-info73540
+Node: cd-read74017
+Node: iso-info74340
+Node: iso-read74539
+Node: CD-ROM Access and Drivers74713
+Node: MMC75137
+Node: GNU/Linux78485
+Node: Microsoft79050
+Node: Solaris79867
+Node: FreeBSD80339
+Node: OS X80763
+Node: Internal Program Organization81423
+Node: ISO-9660 Character Sets87948
+Node: ISO646 d-Characters88263
+Node: ISO646 a-Characters88710
+Node: Glossary89157
+Ref: Glossary-Footnote-1101300
+Node: GNU Free Documentation License101474
+Node: General Index123831
 
 End Tag Table

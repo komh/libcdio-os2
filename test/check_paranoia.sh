@@ -14,15 +14,15 @@ if test "X$top_srcdir" = "X" ; then
   top_srcdir=`pwd`/..
 fi
 
-if test "/usr/bin/cmp" != no -a ""X = X ; then
-  cd_paranoia=$top_builddir/src/cd-paranoia/cd-paranoia 
+if test "f:/usr/local/bin/cmp" != no -a ""X = X ; then
+  cd_paranoia=$top_builddir/src/cd-paranoia/cd-paranoia.exe 
   $cd_paranoia -d $srcdir/cdda.cue -v -r -- "1-"
   if test $? -ne 0 ; then
     exit 6
   fi
   dd bs=16 if=cdda.raw of=cdda-1.raw
   dd bs=16 if=cdda.bin of=cdda-2.raw
-  if /usr/bin/cmp cdda-1.raw cdda-2.raw ; then
+  if f:/usr/local/bin/cmp cdda-1.raw cdda-2.raw ; then
     echo "** Raw cdda.bin extraction okay"
   else
     echo "** Raw cdda.bin extraction differ"
@@ -35,7 +35,7 @@ if test "/usr/bin/cmp" != no -a ""X = X ; then
   if test $? -ne 0 ; then
     exit 6
   fi
-  if /usr/bin/cmp cdda-underrun.raw cdda-good.raw ; then
+  if f:/usr/local/bin/cmp cdda-underrun.raw cdda-good.raw ; then
     echo "** Under-run correction okay"
   else
     echo "** Under-run correction problem"
@@ -47,14 +47,14 @@ if test "/usr/bin/cmp" != no -a ""X = X ; then
     exit 6
   fi
   mv cdda.raw cdda-jitter.raw
-  if /usr/bin/cmp cdda-jitter.raw cdda-good.raw ; then
+  if f:/usr/local/bin/cmp cdda-jitter.raw cdda-good.raw ; then
     echo "** Small jitter correction okay"
   else
     echo "** Small jitter correction problem"
     exit 3
   fi
   tail -3 ./cd-paranoia.log | sed -e's/\[.*\]/\[\]/' > ./cd-paranoia-filtered.log
-  if /usr/bin/cmp $srcdir/cd-paranoia-log.right ./cd-paranoia-filtered.log ; then
+  if f:/usr/local/bin/cmp $srcdir/cd-paranoia-log.right ./cd-paranoia-filtered.log ; then
     echo "** --log option okay"
     rm ./cd-paranoia.log ./cd-paranoia-filtered.log
   else
@@ -67,7 +67,7 @@ if test "/usr/bin/cmp" != no -a ""X = X ; then
     exit 6
   fi
   mv cdda.raw cdda-jitter.raw
-  if /usr/bin/cmp cdda-jitter.raw cdda-good.raw ; then
+  if f:/usr/local/bin/cmp cdda-jitter.raw cdda-good.raw ; then
     echo "** under-run + jitter correction okay"
   else
     echo "** under-run + jitter correction problem"
@@ -77,7 +77,7 @@ if test "/usr/bin/cmp" != no -a ""X = X ; then
   ### FIXME: large jitter is known to fail. Investigate.
   exit 0
 else 
-  if test "/usr/bin/cmp" != no ; then
+  if test "f:/usr/local/bin/cmp" != no ; then
     echo "Don't see 'cmp' program. Test skipped."
   else  
     echo "Don't see libcdio 'cd-paranoia' program. Test skipped."

@@ -5,8 +5,11 @@
 /* config.h.  Generated from config.h.in by configure.  */
 /* config.h.in.  Generated from configure.ac by autoheader.  */
 
+/* Define if building universal (internal helper macro) */
+/* #undef AC_APPLE_UNIVERSAL_BUILD */
+
 /* compiler does least-significant bit first in struct bitfields */
-#define BITFIELD_LSBF 
+#define BITFIELD_LSBF /**/
 
 /* Define 1 if you are compiling using cygwin */
 /* #undef CYGWIN */
@@ -21,19 +24,19 @@
 #define HAVE_BZERO 1
 
 /* Define this if you have libcddb installed */
-#define HAVE_CDDB 
+#define HAVE_CDDB /**/
 
 /* Define to 1 if you have the <CoreFoundation/CFBase.h> header file. */
 /* #undef HAVE_COREFOUNDATION_CFBASE_H */
 
 /* Define to 1 if you have the <curses.h> header file. */
-/* #undef HAVE_CURSES_H */
+#define HAVE_CURSES_H 1
 
 /* Define 1 if you have Darwin OS X-type CD-ROM support */
 /* #undef HAVE_DARWIN_CDROM */
 
 /* Define if time.h defines extern long timezone and int daylight vars. */
-#define HAVE_DAYLIGHT 1
+/* #undef HAVE_DAYLIGHT */
 
 /* Define to 1 if you have the Apple DiskArbitration framework */
 /* #undef HAVE_DISKARBITRATION */
@@ -96,14 +99,14 @@
 /* #undef HAVE_IOKIT_IOKITLIB_H */
 
 /* Supports ISO _Pragma() macro */
-#define HAVE_ISOC99_PRAGMA 
+#define HAVE_ISOC99_PRAGMA /**/
 
 /* Define 1 if you want ISO-9660 Joliet extension support. You must have also
    libiconv installed to get Joliet extension support. */
 #define HAVE_JOLIET 1
 
 /* Define this if your libcurses has keypad */
-#define HAVE_KEYPAD 
+#define HAVE_KEYPAD /**/
 
 /* Define if you have <langinfo.h> and nl_langinfo(CODESET). */
 #define HAVE_LANGINFO_CODESET 1
@@ -112,25 +115,25 @@
 /* #undef HAVE_LIBNSL */
 
 /* Define to 1 if you have the `socket' library (-lsocket). */
-/* #undef HAVE_LIBSOCKET */
+#define HAVE_LIBSOCKET 1
 
 /* Define to 1 if you have the <limits.h> header file. */
 #define HAVE_LIMITS_H 1
 
 /* Define 1 if you have Linux-type CD-ROM support */
-#define HAVE_LINUX_CDROM 1
+/* #undef HAVE_LINUX_CDROM */
 
 /* Define to 1 if you have the <linux/cdrom.h> header file. */
-#define HAVE_LINUX_CDROM_H 1
+/* #undef HAVE_LINUX_CDROM_H */
 
 /* Define 1 if timeout is in cdrom_generic_command struct */
 /* #undef HAVE_LINUX_CDROM_TIMEOUT */
 
 /* Define to 1 if you have the <linux/major.h> header file. */
-#define HAVE_LINUX_MAJOR_H 1
+/* #undef HAVE_LINUX_MAJOR_H */
 
 /* Define to 1 if you have the <linux/version.h> header file. */
-#define HAVE_LINUX_VERSION_H 1
+/* #undef HAVE_LINUX_VERSION_H */
 
 /* Define to 1 if you have the `localtime_r' function. */
 #define HAVE_LOCALTIME_R 1
@@ -148,10 +151,13 @@
 #define HAVE_MEMSET 1
 
 /* Define to 1 if you have the <ncurses.h> header file. */
-#define HAVE_NCURSES_H 1
+/* #undef HAVE_NCURSES_H */
 
 /* Define 1 if you have NetBSD CD-ROM support */
 /* #undef HAVE_NETBSD_CDROM */
+
+/* Define 1 if you have OS/2 CD-ROM support */
+#define HAVE_OS2_CDROM 1
 
 /* Define to 1 if you have the <pwd.h> header file. */
 #define HAVE_PWD_H 1
@@ -205,7 +211,7 @@
 #define HAVE_STRING_H 1
 
 /* Define this if you have struct timespec */
-#define HAVE_STRUCT_TIMESPEC 
+#define HAVE_STRUCT_TIMESPEC /**/
 
 /* Define to 1 if you have the <sys/cdio.h> header file. */
 /* #undef HAVE_SYS_CDIO_H */
@@ -226,12 +232,6 @@
 #define HAVE_SYS_TYPES_H 1
 
 /* Define this <sys/stat.h> defines S_ISLNK() */
-#define HAVE_S_ISLNK 
+#define HAVE_S_ISLNK /**/
 
 /* Define this <sys/stat.h> defines S_ISSOCK() */
-#define HAVE_S_ISSOCK 
-
-/* Define to 1 if timegm is available */
-#define HAVE_TIMEGM 1
-
-/* Define if you have an extern long timenzone variable. */

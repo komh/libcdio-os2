@@ -6,7 +6,7 @@
  */
 
 /*! CDIO_VERSION can as a string in programs to show what version is used. */
-#define CDIO_VERSION "0.81 i686-pc-linux-gnu"
+#define CDIO_VERSION "0.81 i386-pc-os2-emx"
 
 /*! LIBCDIO_VERSION_NUM  can be used for testing in the C preprocessor */
 #define LIBCDIO_VERSION_NUM 81
